@@ -1,0 +1,23 @@
+{
+  "best": "Gradient Boosting",
+  "results": {
+    "Ridge Regression": {
+      "cv_r2": 0.814,
+      "test_r2": 0.821,
+      "mae": 597.6,
+      "rmse": 816.9
+    },
+    "Random Forest": {
+      "cv_r2": 0.868,
+      "test_r2": 0.855,
+      "mae": 465.5,
+      "rmse": 736.0
+    },
+    "Gradient Boosting": {
+      "cv_r2": 0.881,
+      "test_r2": 0.888,
+      "mae": 447.0,
+      "rmse": 647.2
+    }
+  }
+}

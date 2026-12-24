@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.joblib
+metrics.json
+*.db
+*.db.tmp
+*.exe
+library
+.streamlit/secrets.toml
