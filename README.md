@@ -158,7 +158,7 @@ http://localhost:8501
 
 🚀 **Try the Bike Sharing Rental Prediction Dashboard:**
 
-[Open Live Application](bike-sharing-rental-prediction-6gcb8zsf8v5uq3kvtjmfrw.streamlit.app)
+[Open Live Application](https://bike-sharing-rental-prediction-6gcb8zsf8v5uq3kvtjmfrw.streamlit.app/)
 
 ## 📊 Dataset Information
 
